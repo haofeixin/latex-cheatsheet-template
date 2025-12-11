@@ -1,0 +1,41 @@
+\documentclass[a4paper,8pt,landscape]{extarticle}
+
+% 载入通用样式
+\input{../template/style}
+
+\begin{document}
+\scriptsize
+\raggedright
+
+\begin{multicols*}{5}
+
+% ==================================================================
+% Example Section（你可以删除，换成自己课程内容）
+% ==================================================================
+
+\section{Example Section}
+\subheading{Subtitle}
+This is example text with \textbf{highlighted keywords}.
+
+\[
+FV = PV(1+r)^t
+\]
+
+\begin{examblock}
+  \textbf{Example Problem:} Compute the future value.\\
+  \textbf{Steps:}
+  \begin{enumerate}
+    \item Identify \(PV, r, t\)
+    \item Plug into \(FV = PV(1+r)^t\)
+  \end{enumerate}
+\end{examblock}
+
+% 在这里继续写你的内容：
+% \section{Lec 1}
+% ...
+% \section{Lec 2}
+% ...
+
+\end{multicols*}
+
+\end{document}
